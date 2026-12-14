@@ -1,21 +1,24 @@
 #!/usr/bin/env python3
-"""Coco-inspired perfume recipe, version 4 (fresh daytime cluster).
+"""Coco-inspired perfume recipe, version 1 (drops, champion).
 
-Citrus-forward, patchouli-light take for daytime wear.
+An original inspired-by blend from the public notes, not the
+commercial formula. Drops a beginner can count, 3-day rest, and
+two adjustment knobs. Under the 800-character gate.
 """
 
 import os
 
 TEXT = (
-    "'Daylight Copy' - a fresher, citrus-led home blend inspired by the public notes "
-    "(an original recipe, not the commercial one). Makes 30ml. Kit: spray bottle, "
-    "funnel, perfumer's alcohol or high-proof vodka.\n"
-    "Drops: bergamot 32, sweet orange 24, lychee fragrance oil 12, rose 16, jasmine "
-    "10, patchouli 5, vetiver 3, vanilla 8, white musk fragrance oil 10 (120 drops). "
-    "Halving the patchouli keeps the famous sparkle but skips the evening weight.\n"
-    "1) Oils in base-first, citrus last. 2) Top to 30ml with alcohol, shake 30 "
-    "seconds. 3) Rest 48 hours in the dark, shake twice a day, spray on paper before "
-    "skin. Fades too fast? Add 4 drops of white musk. Patch-test; keep from flame."
+    "'Sicilian Dawn' - an inspired-by blend, not the original. Makes 30ml at about "
+    "15%. You need: 30ml spray bottle, small funnel, perfumer's alcohol (or "
+    "high-proof vodka), essential/fragrance oils.\n"
+    "Drops: bergamot 24, sweet orange 18, rose 20, jasmine 14, lychee fragrance oil 8, "
+    "patchouli 10, vetiver 4, vanilla 12, white musk fragrance oil 10 (120 drops, "
+    "about 6ml). The lychee is the bridge: it carries the citrus sparkle into the rose.\n"
+    "1) Add oils base-first (musk to citrus) into the bottle. 2) Top up to 30ml with "
+    "alcohol, cap, shake 30 seconds. 3) Rest 3 days in a dark cupboard, shake daily; "
+    "test on paper. Too sharp? Add 4 drops vanilla. Too sweet? Add 4 drops bergamot. "
+    "Patch-test on skin first; keep away from flame."
 )
 
 
