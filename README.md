@@ -1,6 +1,7 @@
 # The Coco Mademoiselle Copycat Perfume Recipe Contest
 
 ![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-orange)
+[![reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/Frrostless/makefun-cocoperfume-1214/reward.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
 ![Python](https://img.shields.io/badge/Python-3-blue)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
