@@ -1,22 +1,21 @@
 #!/usr/bin/env python3
-"""Coco-inspired perfume recipe, version 3 (rollerball oil cluster).
+"""Coco-inspired perfume recipe, version 4 (fresh daytime cluster).
 
-Alcohol-free version in fractionated coconut oil.
+Citrus-forward, patchouli-light take for daytime wear.
 """
 
 import os
 
 TEXT = (
-    "'Pocket Mademoiselle' - an alcohol-free rollerball inspired by the public notes, "
-    "not the original formula. Makes one 10ml rollerball. Kit: 10ml roller bottle, "
-    "fractionated coconut oil, essential/fragrance oils.\n"
-    "Drops into the bottle: white musk fragrance oil 8, vanilla 8, patchouli 6, "
-    "vetiver 2, rose 14, jasmine 10, lychee fragrance oil 6, bergamot 16, sweet "
-    "orange 12 (82 drops). Oil carries citrus softly, so the orange leads and the "
-    "rose arrives a minute later - that delay is the charm.\n"
-    "1) Add base to top in the order listed. 2) Fill with coconut oil, click the "
-    "roller in, roll between palms one minute. 3) Rest overnight, then use on pulse "
-    "points. Too faint? Add 6 more drops of bergamot. Patch-test first."
+    "'Daylight Copy' - a fresher, citrus-led home blend inspired by the public notes "
+    "(an original recipe, not the commercial one). Makes 30ml. Kit: spray bottle, "
+    "funnel, perfumer's alcohol or high-proof vodka.\n"
+    "Drops: bergamot 32, sweet orange 24, lychee fragrance oil 12, rose 16, jasmine "
+    "10, patchouli 5, vetiver 3, vanilla 8, white musk fragrance oil 10 (120 drops). "
+    "Halving the patchouli keeps the famous sparkle but skips the evening weight.\n"
+    "1) Oils in base-first, citrus last. 2) Top to 30ml with alcohol, shake 30 "
+    "seconds. 3) Rest 48 hours in the dark, shake twice a day, spray on paper before "
+    "skin. Fades too fast? Add 4 drops of white musk. Patch-test; keep from flame."
 )
 
 
