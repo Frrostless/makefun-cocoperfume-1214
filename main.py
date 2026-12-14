@@ -1,22 +1,22 @@
 #!/usr/bin/env python3
-"""Coco-inspired perfume recipe, version 2 (millilitre-precise cluster).
+"""Coco-inspired perfume recipe, version 3 (rollerball oil cluster).
 
-Pipette-measured version for repeatable batches.
+Alcohol-free version in fractionated coconut oil.
 """
 
 import os
 
 TEXT = (
-    "'Orange Over Rose' - inspired by the public notes, an original home blend. "
-    "Makes 30ml eau de parfum strength. Kit: 30ml spray bottle, 1ml pipettes, "
-    "perfumer's alcohol.\n"
-    "Measure in ml: bergamot 1.2, sweet orange 0.9, rose 1.0, jasmine 0.7, lychee "
-    "fragrance oil 0.4, patchouli 0.5, vetiver 0.2, vanilla 0.6, white musk fragrance "
-    "oil 0.5 (6.0ml oils total).\n"
-    "1) Pipette base notes first (musk, vanilla, vetiver, patchouli), then heart "
-    "(rose, jasmine, lychee), then citrus on top. 2) Fill to 30ml with alcohol, shake "
-    "one minute. 3) Rest 3 days dark, shake daily, then wear. Want it brighter next "
-    "batch? Move 0.2ml from vanilla to bergamot. Patch-test first; flammable until dry."
+    "'Pocket Mademoiselle' - an alcohol-free rollerball inspired by the public notes, "
+    "not the original formula. Makes one 10ml rollerball. Kit: 10ml roller bottle, "
+    "fractionated coconut oil, essential/fragrance oils.\n"
+    "Drops into the bottle: white musk fragrance oil 8, vanilla 8, patchouli 6, "
+    "vetiver 2, rose 14, jasmine 10, lychee fragrance oil 6, bergamot 16, sweet "
+    "orange 12 (82 drops). Oil carries citrus softly, so the orange leads and the "
+    "rose arrives a minute later - that delay is the charm.\n"
+    "1) Add base to top in the order listed. 2) Fill with coconut oil, click the "
+    "roller in, roll between palms one minute. 3) Rest overnight, then use on pulse "
+    "points. Too faint? Add 6 more drops of bergamot. Patch-test first."
 )
 
 
